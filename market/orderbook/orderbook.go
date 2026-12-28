@@ -186,3 +186,5 @@ func removeLevel(levels []*types.Level, price decimal.Decimal) []*types.Level {
 	}
 	return levels
 }
+
+// Add necessary validation logic for order book deltas
